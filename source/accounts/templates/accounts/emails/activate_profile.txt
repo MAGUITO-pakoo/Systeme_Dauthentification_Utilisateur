@@ -1,5 +1,5 @@
 {% load i18n %}
 
-{% trans 'To activate your profile, please follow this link:' %}
+{% trans "Pour activer votre profil, veuillez suivre ce lien :" %}
 
 {{ uri }}

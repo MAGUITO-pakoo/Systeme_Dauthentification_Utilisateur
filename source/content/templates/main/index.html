@@ -6,11 +6,11 @@
 
     {% if request.user.is_authenticated %}
 
-        {% translate 'Your username is' %} <b>{{ request.user.username }}</b>.
+        {% translate 'Votre nom d’utilisateur est' %} <b>{{ request.user.username }}</b>.
 
     {% else %}
 
-        {% translate 'You are a guest.' %}
+        {% translate 'Vous êtes un invité.' %}
 
     {% endif %}
 

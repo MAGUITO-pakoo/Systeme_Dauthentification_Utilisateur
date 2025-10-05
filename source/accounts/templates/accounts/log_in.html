@@ -4,14 +4,14 @@
 
 {% block content %}
 
-    <h4>{% translate 'Log in' %}</h4>
+    <h4>{% translate "Se connecter" %}</h4>
 
     <form method="post">
 
         {% csrf_token %}
         {% bootstrap_form form %}
 
-        <button class="btn btn-primary">{% translate 'Log in' %}</button>
+        <button class="btn btn-primary">{% translate "Se connecter" %}</button>
 
     </form>
 
@@ -19,13 +19,13 @@
 
     <ul>
         <li>
-            <a href="{% url 'accounts:restore_password' %}">{% translate 'Forgot your password?' %}</a>
+            <a href="{% url 'accounts:restore_password' %}">{% translate "Mot de passe oublié ?" %}</a>
         </li>
         <li>
-            <a href="{% url 'accounts:remind_username' %}">{% translate 'Forgot your username?' %}</a>
+            <a href="{% url 'accounts:remind_username' %}">{% translate "Nom d'utilisateur oublié ?" %}</a>
         </li>
         <li>
-            <a href="{% url 'accounts:resend_activation_code' %}">{% translate 'Resend an activation code' %}</a>
+            <a href="{% url 'accounts:resend_activation_code' %}">{% translate "Renvoyer un code d'activation" %}</a>
         </li>
     </ul>
 

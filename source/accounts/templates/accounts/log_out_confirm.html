@@ -4,15 +4,15 @@
 
 {% block content %}
 
-    <h4>{% translate 'Log out' %}</h4>
+    <h4>{% translate "Se déconnecter" %}</h4>
 
     <p>
-        {% translate 'Confirm this action:' %}
+        {% translate "Confirmer cette action :" %}
     </p>
 
     <form action="{% url 'accounts:log_out' %}" method="post">
         {% csrf_token %}
-        <button class="btn btn-success">{% translate 'Log out' %}</button>
+        <button class="btn btn-success">{% translate "Se déconnecter" %}</button>
     </form>
 
 {% endblock content %}

@@ -4,14 +4,14 @@
 
 {% block content %}
 
-    <h4>{% translate 'Remind a username' %}</h4>
+    <h4>{% translate 'Rappel du nom d’utilisateur' %}</h4>
 
     <form method="post">
 
         {% csrf_token %}
         {% bootstrap_form form %}
 
-        <button class="btn btn-primary">{% translate 'Next' %}</button>
+        <button class="btn btn-primary">{% translate 'Suivant' %}</button>
 
     </form>
 
@@ -19,7 +19,7 @@
 
     <ul>
         <li>
-            <a href="{% url 'accounts:log_in' %}">{% translate 'Log in' %}</a>
+            <a href="{% url 'accounts:log_in' %}">{% translate 'Se connecter' %}</a>
         </li>
     </ul>
 
